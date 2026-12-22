@@ -4,8 +4,12 @@ I'm a physical chemist working on spectroscopy, quantum chemical calculations an
 
 ## Current projects
 
-- **pchem-python-module**    - A python module to automate certain aspects of physical chemistry research
-- **masterthesis**    - My master thesis in physical chemistry / spectroscopy
+- **homeserver-setup** - Building a homeserver form an old laptop and some drives
+- **pchem-python-module** - A python module to automate certain aspects of physical chemistry research
+
+## Finished projects
+
+- **masterthesis** - My master thesis in physical chemistry / spectroscopy
 
 ## Skills
 
